@@ -16,8 +16,12 @@
 
 html,
 body {
+  font-size: 18px;
   height: 100%;
   scroll-behavior: smooth;
+  @media(max-width: 768px) {
+    font-size: 16px;
+  }
 }
 
 body {
@@ -46,7 +50,6 @@ textarea {
 }
 
 button {
-  background-color: blue;
   color: inherit;
   cursor: pointer;
 }

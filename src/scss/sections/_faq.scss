@@ -22,19 +22,59 @@
     justify-content: space-between;
     align-items: center;
   }
-  &__item-arrow{
+
+  &__item-arrow {
     width: 40px;
     height: 40px;
     background-color: $btn-arrow-bg-color;
     border-radius: 16px;
   }
-  &__action{
+
+  &__action {
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-bottom: 40px;
   }
-  &__button{
+
+  &__button {
     @include btnPrimary($btn-primary-text, $btn-btn-bg-color);
     width: 245px;
   }
+
+  &__request {
+    background-color: $bg-blue;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 32px;
+    color: $text-white;
+    @media (max-width: 768px) {
+      max-width: 703px;
+
+    }
+  }
+
+  &__request-head {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 21px;
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  &__request-action {
+    background-color: $btn-secondary-bg;
+    border-radius: 16px;
+    padding: 16px 112.5px;
+    font-size: 17px;
+    color: $text-primary;
+    @media (max-width: 768px) {
+      padding: 13px 84px;
+    }
+  }
 }
+
+
